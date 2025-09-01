@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.node.blogs.body
+    - field.field.node.blogs.field_like_counts
     - field.field.node.blogs.field_news_tags
     - field.field.node.blogs.field_publish_date
     - node.type.blogs
@@ -27,7 +28,16 @@ content:
       link_class_open: ecf-open
       link_class_close: ecf-close
     third_party_settings: {  }
-    weight: 101
+    weight: 1
+    region: content
+  field_like_counts:
+    type: number_integer
+    label: above
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 4
     region: content
   field_news_tags:
     type: entity_reference_label
@@ -35,7 +45,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 103
+    weight: 3
     region: content
   field_publish_date:
     type: datetime_default
@@ -44,11 +54,11 @@ content:
       timezone_override: ''
       format_type: medium
     third_party_settings: {  }
-    weight: 102
+    weight: 2
     region: content
   links:
     settings: {  }
     third_party_settings: {  }
-    weight: 100
+    weight: 0
     region: content
 hidden: {  }

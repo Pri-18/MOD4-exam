@@ -12,6 +12,7 @@ regions:
   primary_menu: 'Primary Menu'
   secondary_menu: 'secondary_menu'
   breadcrumb: 'Breadcrumb'
+  title: 'title'
   content: 'Content'
   sidebar_first: 'Sidebar First'
   sidebar_second: 'Sidebar Second'

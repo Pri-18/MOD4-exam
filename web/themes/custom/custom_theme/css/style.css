@@ -76,6 +76,14 @@ article {
   margin: 1rem 0;
 }
 
+.region-sidebar-first {
+  max-width: 20%;
+}
+
+.node__content {
+  text-align: right;
+}
+
 /* Breadcrumbs */
 .breadcrumb-wrapper {
   background-color: #d1fae5; /* pastel teal */

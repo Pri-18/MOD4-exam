@@ -5,6 +5,7 @@ dependencies:
   config:
     - core.entity_view_mode.node.teaser
     - field.field.node.blogs.body
+    - field.field.node.blogs.field_like_counts
     - field.field.node.blogs.field_news_tags
     - field.field.node.blogs.field_publish_date
     - node.type.blogs
@@ -30,5 +31,6 @@ content:
     weight: 100
     region: content
 hidden:
+  field_like_counts: true
   field_news_tags: true
   field_publish_date: true
