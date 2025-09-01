@@ -1,0 +1,27 @@
+
+<article{{ attributes.addClass(classes) }}>
+
+  {{ title_prefix }}
+  {% if label and not page %}
+    <h2{{ title_attributes }}>
+      <a href="{{ url }}" rel="bookmark">{{ label }}</a>
+    </h2>
+  {% endif %}
+  {{ title_suffix }}
+  
+  <div{{ content_attributes.addClass('node__content') }}>
+    {{ content }}
+  </div>
+
+  {% if display_submitted %}
+      {{ author_picture }}
+      <div{{ author_attributes.addClass('node__submitted') }}>
+        {% trans %}Published on {{ date }}{% endtrans %}
+        <div class="author"> 
+        {% trans %}Published by {{ author_name }}{% endtrans %}</div>
+        {{ metadata }}
+      </div>
+  {% endif %}
+
+
+</article>

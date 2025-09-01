@@ -1,0 +1,15 @@
+uuid: 296142f9-00ee-467a-a8b2-2ccde4c9654c
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.blogs
+  module:
+    - node
+id: guest_blogger
+label: 'Guest Blogger'
+weight: 5
+is_admin: null
+permissions:
+  - 'create blogs content'
+  - 'edit own blogs content'

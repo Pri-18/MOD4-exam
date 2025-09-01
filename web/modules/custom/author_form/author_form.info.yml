@@ -1,0 +1,5 @@
+name: 'author_form'
+type: module
+description: 'To build the author registration form.'
+package: Custom
+core_version_requirement: ^10 || ^11

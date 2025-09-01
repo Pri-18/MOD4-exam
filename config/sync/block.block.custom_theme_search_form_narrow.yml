@@ -1,0 +1,23 @@
+uuid: bb6d2f16-89ac-48d6-bbd0-18da3e8b366a
+langcode: en
+status: false
+dependencies:
+  module:
+    - search
+  theme:
+    - custom_theme
+_core:
+  default_config_hash: yEBET0cqDbk8dkWzaJw-8CKft0961VBflsISoSR6Lj8
+id: custom_theme_search_form_narrow
+theme: custom_theme
+region: primary_menu
+weight: -7
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: 'Search form (narrow)'
+  label_display: '0'
+  provider: search
+  page_id: ''
+visibility: {  }

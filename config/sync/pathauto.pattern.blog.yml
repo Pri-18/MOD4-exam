@@ -1,0 +1,22 @@
+uuid: c806ea62-744d-4290-94cd-e9616398c5ac
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: blog
+label: 'blog '
+type: 'canonical_entities:node'
+pattern: '[node:title]'
+selection_criteria:
+  1d2e1291-fd33-42b4-8436-c85749b065de:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: 1d2e1291-fd33-42b4-8436-c85749b065de
+    context_mapping:
+      node: node
+    bundles:
+      blogs: blogs
+selection_logic: and
+weight: -5
+relationships: {  }

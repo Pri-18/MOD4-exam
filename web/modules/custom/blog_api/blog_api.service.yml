@@ -1,0 +1,5 @@
+services:
+  custom_api.custom_api_controller:
+    class: Drupal\blog_api\Controller\BlogApiController
+    arguments:
+      - '@entity_type.manager'

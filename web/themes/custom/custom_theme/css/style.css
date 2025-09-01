@@ -1,0 +1,128 @@
+/* Global styles */
+body {
+  background-color: #f3f4f6; /* light gray background */
+  color: #1f2937; /* dark gray text */
+  font-family: "Inter", "Helvetica Neue", sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+header {
+  background: #1e3a8a; /* deep blue */
+  color: #fff;
+  padding: 1rem;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.header-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.field__label,
+.field__item {
+  align-self: flex-end;
+}
+
+.header {
+  width: 90%;
+}
+
+.nav-level-0 {
+  display: flex;
+  list-style: none;
+  margin-left: -900px;
+}
+ 
+/* Navigation / menu */
+.menu-wrapper {
+  display: flex;
+  justify-content: space-between;
+  width: 25%;
+}
+
+.menu-wrapper a {
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+  margin: 0 0.5rem;
+  transition: color 0.2s;
+}
+
+.menu-wrapper a:hover {
+  color: #93c5fd; /* lighter blue hover */
+}
+
+.navbar-brand a.site-title {
+  color: #d1fae5;
+}
+
+/* Content area */
+.content-wrapper {
+  display: flex;
+  justify-content: space-between;
+  background-color: #e0f2fe; /* light blue background */
+  align-items: center;
+  padding: 1rem;
+  border-radius: 12px;
+  margin: 1rem 0;
+}
+
+/* Breadcrumbs */
+.breadcrumb-wrapper {
+  background-color: #d1fae5; /* pastel teal */
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+p {
+  margin: 1rem;
+  color: #374151;
+}
+
+/* Regions */
+.region {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.field__label,
+.field__item:not(:first-child),
+.field__items {
+  text-align: right !important;
+}
+
+
+/* Submitted block */
+.node__submitted {
+  display: inline-block;
+  align-self: flex-end;
+  background-color: #0d9488 !important;
+  color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+
+.author {
+  display: block;
+}
+
+/* Footer */
+footer {
+  background-color: #111827;
+  color: #f9fafb;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
