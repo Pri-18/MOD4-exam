@@ -1,0 +1,5 @@
+name: Blog Cron
+description: Delete blogs created by Guest Bloggers one year old
+core_version_requirement: ^10 || ^9
+type: module
+package: Custom

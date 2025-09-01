@@ -1,0 +1,25 @@
+uuid: 7d4e98ac-c8f9-4277-bc98-a7352438a2e4
+langcode: en
+status: true
+dependencies:
+  module:
+    - custom_like
+    - system
+  theme:
+    - custom_theme
+id: custom_theme_relatedblockcustom
+theme: custom_theme
+region: sidebar_first
+weight: 0
+provider: null
+plugin: custom_like_related_block_custom
+settings:
+  id: custom_like_related_block_custom
+  label: 'related block custom'
+  label_display: '0'
+  provider: custom_like
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/node/*'

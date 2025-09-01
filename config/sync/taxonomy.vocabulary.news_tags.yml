@@ -1,0 +1,9 @@
+uuid: 0c966d7e-a752-4fb4-b779-1ecc69745b6d
+langcode: en
+status: true
+dependencies: {  }
+name: 'News tags'
+vid: news_tags
+description: null
+weight: 0
+new_revision: false

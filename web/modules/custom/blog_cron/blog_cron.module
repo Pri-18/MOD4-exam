@@ -1,0 +1,22 @@
+<?php
+
+/**
+ * Implements hook_cron().
+ */
+function blog_cron_cron() {
+  $date = new \DateTime('-1 year');
+  // dd(date('Y-m-d', $date->getTimestamp()));
+  $nids = \Drupal::entityQuery('node')
+    ->condition('type', 'blogs')
+    ->condition('uid.entity.roles.target_id', 'guest_blogger')
+    ->condition('field_publish_date', date('Y-m-d', $date->getTimestamp()), '<=')
+    ->accessCheck(TRUE)
+    ->execute();
+
+  if (!empty($nids)) {
+    $storage_handler = \Drupal::entityTypeManager()->getStorage('node');
+    $nodes = $storage_handler->loadMultiple($nids);
+    $storage_handler->delete($nodes);
+  }
+
+}

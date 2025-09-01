@@ -1,0 +1,15 @@
+uuid: ef7627f4-7a3f-4f4e-a57a-d950e669a222
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.blogs
+  module:
+    - node
+id: blogger
+label: Blogger
+weight: 4
+is_admin: null
+permissions:
+  - 'create blogs content'
+  - 'edit own blogs content'

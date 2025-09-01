@@ -1,0 +1,5 @@
+name: 'blog_api'
+type: module
+description: 'To expose json.'
+package: Custom
+core_version_requirement: ^10 || ^11

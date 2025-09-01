@@ -1,0 +1,15 @@
+custom_api.example:
+  path: '/blog-api/json'
+  defaults:
+    _title: 'Json response'
+    _controller: '\Drupal\blog_api\Controller\BlogApiController::getContent'
+  requirements:
+    _permission: 'administer site configuration'
+ 
+custom_api.configurable:
+  path: '/blog-api/json/filter'
+  defaults:
+    _title: 'Configurable Blog API'
+    _controller: '\Drupal\blog_api\Controller\BlogApiController::getFilteredContent'
+  requirements:
+    _permission: 'administer site configuration'

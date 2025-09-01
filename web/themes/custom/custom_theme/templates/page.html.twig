@@ -1,0 +1,37 @@
+<header>
+  <div class="header-wrapper">
+    {{ page.header }}
+
+    <div class="menu-wrapper">
+    {{ page.primary_menu }}
+    {{ page.secondary_menu }}
+    </div>
+  </div>
+</header>
+
+<main class="container my-4">
+  <div class="breadcrumb-wrapper">
+    {{ page.breadcrumb }}
+  </div>  
+  
+  <div class="title">
+    {{ page.title }}
+  </div>
+
+  <div class="content-wrapper m-4">
+    {{ page.sidebar_first }}
+    {{ page.content }}
+  </div>
+
+  <div class="container">
+    {{ page.extra_content }}
+    {% block main %} {% endblock %}
+  </div>
+
+</main>
+
+<footer>
+  {{ page.footer }}
+</footer>
+
+<js-bottom-placeholder token="{{ placeholder_token }}"> </js-bottom-placeholder>

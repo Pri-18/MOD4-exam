@@ -2,3 +2,11 @@ name: exam-app
 recipe: drupal10
 config:
   webroot: web
+services:
+  mailhog:
+    type: mailhog
+    portforward: true
+tooling:
+  mailhog:
+    service: mailhog
+    

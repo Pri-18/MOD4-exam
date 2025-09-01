@@ -1,0 +1,56 @@
+{% set now = "now"|date("U") %}
+
+<div class="card-wrapper">
+
+  {# Upcoming, Live Events #}
+
+  <div class="cards">
+      <h3>Ongoing & Upcoming Events</h3>
+    <div class="event-cards">
+    {% for row in rows %}
+      {% set start = row.content['#row']._entity.field_date.value|date("U") %}
+      {% set end = row.content['#row']._entity.field_ending_time.value|date("U") %}
+
+      {% if now < end %}
+        <div class="event-card col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              {% if now >= start and now <= end %}
+                <span class="live-badge">LIVE</span>
+              {% endif %}
+              {% if now <= start %}
+                <span class="upcoming-badge">UPCOMING</span>
+              {% endif %}
+              {{ row.content }}
+            </div>
+          </div>
+        </div>
+      {% endif %}
+    {% endfor %}
+      </div>
+  </div>
+
+  {# Past Events #}
+
+  <div class="cards">
+      <h3>Past Events</h3>
+      <div class="event-cards">
+    {% for row in rows %}
+      {% set start = row.content['#row']._entity.field_date.value|date("U") %}
+      {% set end = row.content['#row']._entity.field_ending_time.value|date("U") %}
+
+      {% if now >= end %}
+        <div class="event-card col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <span class="outdated-badge">OUTDATED</span>
+              {{ row.content }}
+            </div>
+          </div>
+        </div>
+      {% endif %}
+    {% endfor %}
+    </div>
+  </div>
+
+</div>

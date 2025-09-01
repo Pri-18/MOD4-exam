@@ -1,0 +1,22 @@
+uuid: 8f06ca16-1227-4b08-88e5-b99e790e9dde
+langcode: en
+status: true
+dependencies:
+  module:
+    - taxonomy
+id: news_tags
+label: 'Blog tags'
+type: 'canonical_entities:taxonomy_term'
+pattern: '[term:name]'
+selection_criteria:
+  67312e7f-eddc-480e-a1a7-53818e7cda7e:
+    id: 'entity_bundle:taxonomy_term'
+    negate: false
+    uuid: 67312e7f-eddc-480e-a1a7-53818e7cda7e
+    context_mapping:
+      taxonomy_term: taxonomy_term
+    bundles:
+      news_tags: news_tags
+selection_logic: and
+weight: -5
+relationships: {  }

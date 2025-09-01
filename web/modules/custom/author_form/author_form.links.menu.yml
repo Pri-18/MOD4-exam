@@ -1,0 +1,6 @@
+author_form.menu:
+  title: 'Become an author'
+  description: 'Become an author'
+  route_name: author_form.form
+  menu_name: main
+  weight: 100
